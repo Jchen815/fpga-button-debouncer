@@ -1,0 +1,8 @@
+IO_LOC "clk" 52;
+IO_PORT "clk" PULL_MODE=UP;
+
+IO_LOC "btn_raw" 4;
+IO_PORT "btn_raw" PULL_MODE=UP;
+
+IO_LOC "led" 10;
+IO_PORT "led" DRIVE=8;
